@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alyona’s cakes</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: "Segoe UI", Arial, sans-serif;
+            background: #fffaf7;
+            color: #333;
+        }
+        header {
+            background: #f7c5c5;
+            color: #fff;
+            text-align: center;
+            padding: 30px 20px;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+        header p {
+            font-size: 1.2em;
+        }
+        nav {
+            background: #fff;
+            padding: 10px;
+            text-align: center;
+            border-bottom: 2px solid #f7c5c5;
+        }
+        nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: #d94a4a;
+            font-weight: bold;
+        }
+        .section {
+            max-width: 1000px;
+            margin: auto;
+            padding: 50px 20px;
+        }
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .product {
+            background: #fff;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            text-align: center;
+            padding: 20px;
+            transition: transform 0.2s;
+        }
+        .product:hover {
+            transform: scale(1.05);
+        }
+        .product img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+        footer {
+            background: #f7c5c5;
+            color: #fff;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+        }
+        footer a {
+            color: #fff;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Alyona’s cakes</h1>
+        <p>Тортики и панкейки с любовью ❤️</p>
+    </header>
+
+    <nav>
+        <a href="#about">О нас</a>
+        <a href="#menu">Меню</a>
+        <a href="#contact">Контакты</a>
+    </nav>
+
+    <section class="section" id="about">
+        <h2>О нас</h2>
+        <p>
+            Добро пожаловать в <b>Alyona’s cakes</b>! Мы готовим вкуснейшие 
+            домашние торты, нежные панкейки и другие сладости, которые подарят радость 
+            вам и вашим близким. Каждый десерт делается с душой и из свежих ингредиентов.
+        </p>
+    </section>
+
+    <section class="section" id="menu">
+        <h2>Наш ассортимент</h2>
+        <div class="products">
+            <div class="product">
+                <img src="https://source.unsplash.com/400x300/?chocolate-cake" alt="Шоколадный торт">
+                <h3>Шоколадный торт</h3>
+                <p>Насыщенный шоколадный торт с кремом из бельгийского шоколада. Идеален для праздника и дня рождения.</p>
+            </div>
+            <div class="product">
+                <img src="https://source.unsplash.com/400x300/?vanilla-cake" alt="Ванильный торт">
+                <h3>Ванильный торт</h3>
+                <p>Лёгкий ванильный торт с воздушным кремом. Потрясающе вкусный и нежный десерт для любого случая.</p>
+            </div>
+            <div class="product">
+                <img src="https://source.unsplash.com/400x300/?strawberry-cake" alt="Клубничный торт">
+                <h3>Клубничный торт</h3>
+                <p>Сочетание свежей клубники и крема – настоящий праздник вкуса. Красивый и ароматный десерт.</p>
+            </div>
+            <div class="product">
+                <img src="https://source.unsplash.com/400x300/?pancakes" alt="Панкейки">
+                <h3>Панкейки</h3>
+                <p>Пышные панкейки с разными вкусами: шоколад, банан, ягоды. Идеально к завтраку или к чаю.</p>
+            </div>
+            <div class="product">
+                <img src="https://source.unsplash.com/400x300/?cheesecake" alt="Чизкейк">
+                <h3>Чизкейк</h3>
+                <p>Нежный сливочный чизкейк с хрустящей основой. Классический или с ягодным топпингом.</p>
+            </div>
+            <div class="product">
+                <img src="https://source.unsplash.com/400x300/?cupcakes" alt="Капкейки">
+                <h3>Капкейки</h3>
+                <p>Яркие мини-кексы с кремовой начинкой, идеально подходят для маленьких праздников или чаепитий.</p>
+            </div>
+            <div class="product">
+                <img src="https://source.unsplash.com/400x300/?layered-cake" alt="Слоёный торт">
+                <h3>Слоёный торт</h3>
+                <p>Красивый многоярусный торт с разнообразными начинками. Для больших торжеств и свадеб.</p>
+            </div>
+            <div class="product">
+                <img src="https://source.unsplash.com/400x300/?muffins" alt="Маффины">
+                <h3>Маффины</h3>
+                <p>Нежные и ароматные маффины с ягодами или шоколадом. Прекрасный вариант к кофе.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="contact">
+        <h2>Контакты</h2>
+        <p><b>Телефон:</b> <a href="tel:+79206984172">+7 (920) 698-41-72</a></p>
+        <p><b>Telegram:</b> <a href="https://t.me/AlyonkaAlyona">@AlyonkaAlyona</a></p>
+        <p><b>Email:</b> <a href="mailto:alenaxas188@mail.ru">alenaxas188@mail.ru</a></p>
+    </section>
+
+    <footer>
+        <p>© 2025 Alyona’s cakes. Все права защищены.</p>
+    </footer>
+
+</body>
+</html>
